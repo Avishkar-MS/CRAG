@@ -1,0 +1,33 @@
+# LangChain ecosystem
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-openai>=0.2.0          # OpenAI-compatible chat client (used for LMstudio)
+langchain-huggingface>=0.1.0     # local sentence-transformers embeddings
+langgraph>=0.2.0
+
+# Vector store
+chromadb>=0.5.0
+langchain-chroma>=0.1.4
+
+# Local embeddings
+sentence-transformers>=3.0.0
+
+# Web-search fallback (A1)
+ddgs>=6.0.0                       # keyless DuckDuckGo search (default provider)
+langchain-tavily>=0.1.0          # optional Tavily provider (used only if selected)
+
+# Document loaders
+pypdf>=4.0.0                      # PDF loading
+
+# API service (E1)
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+sse-starlette>=2.1.0             # EventSourceResponse for SSE streaming
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+tiktoken>=0.7.0
+
+# Dev/testing
+pytest>=8.0.0

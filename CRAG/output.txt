@@ -1,0 +1,48 @@
+/query/stream endpoint 
+
+event: node
+data: {"node": "retriever", "documents": 2}
+
+event: node
+data: {"node": "grader", "grade": "no"}
+
+event: node
+data: {"node": "rewriter", "current_query": "Explain the LangChain framework, including its purpose, core components, and typical use cases for building AI applications.", "rewrite_count": 1}
+
+event: node
+data: {"node": "retriever", "documents": 2}
+
+event: node
+data: {"node": "grader", "grade": "no"}
+
+: ping - 2026-06-30 07:02:27.877180+00:00
+
+event: node
+data: {"node": "rewriter", "current_query": "Provide an overview of the LangChain framework for building language\u2011model applications, including its components, architecture, and typical use cases.", "rewrite_count": 2}
+
+event: node
+data: {"node": "retriever", "documents": 2}
+
+event: node
+data: {"node": "grader", "grade": "no"}
+
+event: node
+data: {"node": "web_search", "documents": 3}
+
+event: node
+data: {"node": "generator", "answer_chars": 1510}
+
+event: answer
+data: {"answer": "**LangChain \u2013 a quick overview**\n\nLangChain is a software framework that makes it easier to build applications around large language models (LLMs). Its main purpose is to provide a *standard interface* for calling any LLM, while also handling common tasks such as:\n\n1. **Data retrieval** \u2013 pulling in relevant information (e.g., from documents or APIs) that the LLM can use to answer a user\u2019s query.  \n2. **Action tools** \u2013 allowing the LLM to trigger external actions (e.g., calling an API, writing a file) as part of its response.  \n3. **Combining multiple models** \u2013 letting developers mix and match different LLMs within a single application.\n\nBecause of this abstraction, developers can experiment with different models or mix several models together without having to rewrite the plumbing each time. The framework also includes components for prompts, chains (sequences of operations), memory management, and more.\n\nIn practice, a typical LangChain workflow looks like this:\n\n1. **User query** \u2192  \n2. **Retrieval step**: fetch relevant context (e.g., from a database or web source).  \n3. **LLM step**: feed the retrieved context to an LLM, which generates a response.  \n4. **Post\u2011processing**: the framework can format the answer, call additional tools, or store conversation history.\n\nThis architecture is especially useful for tasks such as retrieval\u2011augmented Q&A over private documents, summarization, structured data extraction, natural\u2011language SQL generation, code assistance, and API integration.", "web_searched": true, "sources": ["https://www.digitalocean.com/community/conceptual-articles/langchain-framework-explained", "https://www.geeksforgeeks.org/artificial-intelligence/introduction-to-langchain/", "https://www.metacto.com/blogs/what-is-langchain-a-developer-s-guide-to-llm-application-development"]}
+
+
+/query endpoint:
+{
+  "answer": "**Large Language Models (LLMs)** are AI systems that use deep‑learning techniques and massive amounts of text data to understand, summarize, generate, and predict human language. They process vast corpora of written material so that they can produce coherent text, answer questions, and perform various language‑related tasks. In short, an LLM is a sophisticated algorithm that learns patterns in language and can then generate or manipulate text in ways that resemble human communication.  \n\n*Sources:*  \n- IBM Think: “Large language models are AI systems capable of understanding and generating human language by processing vast amounts of text data.”  \n- TechTarget: “A large language model is an AI algorithm that uses deep learning and massive data sets to understand, summarize, generate and predict content.”",
+  "web_searched": true,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Large_language_model",
+    "https://www.ibm.com/think/topics/large-language-models",
+    "https://www.techtarget.com/whatis/definition/large-language-model-LLM"
+  ]
+}
